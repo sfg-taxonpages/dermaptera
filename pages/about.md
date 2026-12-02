@@ -21,6 +21,8 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 ### Alumni
 
+|name|role|
+|----|----|
 | Michael D. Maehr | Founding Curator |
 | Fabian Haas | Data Contributor |
 | Lesley S. Deem | Editor |
