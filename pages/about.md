@@ -21,12 +21,12 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 ### Alumni
 
-| Michael D. Maehr\* | Founding Curator |
-| Fabian Haas\* | Data Contributor |
-| Lesley S. Deem\* | Editor |
+| Michael D. Maehr | Founding Curator |
+| Fabian Haas | Data Contributor |
+| Lesley S. Deem | Editor |
 | Rich Flood | Facilitator |
 | Marilyn Beckman | Facilitator |
-| David C. Eades\* | Founding Species File Developer |
+| David C. Eades | Founding Species File Developer |
 
 
 - **Cite** this website: Hopkins, H. & Eliseev, B., Dermaptera Species File. [retrieval date]. <https://dermaptera.speciesfile.org>. See also [Terms of use](#terms-of-use).
