@@ -9,17 +9,25 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 ## Project development and maintenance
 
+### Current Working Group
+
 |name|role|
 |----|----|
 | Heidi Hopkins | Lead Curator |
 | Boris Eliseev | Assistant Curator |
 | Stephan Kleinfelder | Data Contributor |
+| José Luis Pereira | Facilitator |
+| Matt Yoder | Facilitator |
+
+### Alumni
+
 | Michael D. Maehr\* | Founding Curator |
 | Fabian Haas\* | Data Contributor |
 | Lesley S. Deem\* | Editor |
+| Rich Flood | Facilitator |
+| Marilyn Beckman | Facilitator |
 | David C. Eades\* | Founding Species File Developer |
 
-_\* Now inactive._
 
 - **Cite** this website: Hopkins, H. & Eliseev, B., Dermaptera Species File. [retrieval date]. <https://dermaptera.speciesfile.org>. See also [Terms of use](#terms-of-use).
 
