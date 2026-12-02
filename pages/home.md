@@ -9,7 +9,7 @@ import SectionData from './components/Section/SectionData.vue'
 <GalleryCarousel :depiction-id="[1288923,1288924,1288925,1288926,1288927,1288928,1288929,1288930]" citations height="750px">
   <div class="flex flex-col justify-center items-center w-full h-full bg-black/25 text-white gap-4 px-4 box-border">
     <span class="text-4xl font-medium">{{ app:project_name }}</span>
-    <p class="text-lg sm:text-xl text-center container">A taxanomic database of the world's Dermaptera</p>
+    <p class="text-lg sm:text-xl text-center container">A taxonomic database of the world's Dermaptera</p>
     <div class="mx-auto flex flex-col items-center mt-6 sm:mt-10 w-full">
       <autocomplete-otu class="w-full sm:w-96 text-base-content ml-2 sm:ml-0" placeholder="Search by taxon name" autofocus/>
          <p class="text-sm sm:text-base"><em>Explore! Try searching for any taxon from <router-link to="/otus/887721">Dermaptera</router-link> or just type Forficula to get started</em></p>
